@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>หมู่บ้านในตำบลคำพอุง (ไม่มีขอบเขต)</name>
+  <description>ไฟล์นี้มีเฉพาะจุดหมู่บ้านทั้งหมดในตำบลคำพอุง</description>
+
+  
+    <Placemark>
+      <name>บ้านภูเขาทอง หมู่ 9</name>
+      <Point>
+        <coordinates>103.8506944,16.4040556,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านภูเขาทอง หมู่ 5</name>
+      <Point>
+        <coordinates>103.85378,16.406585,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านนางงาม หมู่ 11</name>
+      <Point>
+        <coordinates>103.882197,16.448523,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านโคกสำราญ หมู่ 6</name>
+      <Point>
+        <coordinates>103.837051,16.377704,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านบึงบรูพา หมู่ 7</name>
+      <Point>
+        <coordinates>103.833944,16.371036,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านคำพอุง หมู่ 8</name>
+      <Point>
+        <coordinates>103.82992,16.372722,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านคำเจริญ หมู่ 13</name>
+      <Point>
+        <coordinates>103.832062,16.372265,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านคำพอุง หมู่ 3</name>
+      <Point>
+        <coordinates>103.832934,16.373028,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านธาตุจอมศรี หมู่ 2</name>
+      <Point>
+        <coordinates>103.838721,16.373831,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านโคกสมบูรณ์ หมู่ 12</name>
+      <Point>
+        <coordinates>103.825938,16.385413,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านโคกใหญ่ หมู่ 4</name>
+      <Point>
+        <coordinates>103.828421,16.384892,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านโนนใหญ่ หมู่ 1</name>
+      <Point>
+        <coordinates>103.800389,16.409715,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>บ้านเกษตรสมบูรณ์ หมู่ 10</name>
+      <Point>
+        <coordinates>103.797384,16.410926,0</coordinates>
+      </Point>
+    </Placemark>
+    
+
+</Document>
+</kml>
