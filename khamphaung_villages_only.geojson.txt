@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านภูเขาทอง หมู่ 9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.8506944, 16.4040556]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านภูเขาทอง หมู่ 5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.853780, 16.406585]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านนางงาม หมู่ 11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.882197, 16.448523]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านโคกสำราญ หมู่ 6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.837051, 16.377704]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านบึงบรูพา หมู่ 7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.833944, 16.371036]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านคำพอุง หมู่ 8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.829920, 16.372722]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านคำเจริญ หมู่ 13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.832062, 16.372265]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านคำพอุง หมู่ 3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.832934, 16.373028]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านธาตุจอมศรี หมู่ 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.838721, 16.373831]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านโคกสมบูรณ์ หมู่ 12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.825938, 16.385413]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านโคกใหญ่ หมู่ 4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.828421, 16.384892]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านโนนใหญ่ หมู่ 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.800389, 16.409715]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "บ้านเกษตรสมบูรณ์ หมู่ 10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [103.797384, 16.410926]
+      }
+    }
+  ]
+}
